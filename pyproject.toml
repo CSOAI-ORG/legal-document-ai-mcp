@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "legal-document-ai-mcp"
-version = "1.0.10"
+version = "1.0.11"
 readme = "README.md"
 description = "AI-powered legal document ai MCP server for agents. Supports generate nda, explain clause, define legal term. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-legal-document-ai-mcp = "server:main"
-legal_document_ai_mcp = "server:main"
+legal-document-ai-mcp = "legal_document_ai_mcp.server:main"
+legal_document_ai_mcp = "legal_document_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["legal_document_ai_mcp"]
