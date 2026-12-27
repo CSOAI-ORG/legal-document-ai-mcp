@@ -9,7 +9,7 @@ description = "AI-powered legal document ai MCP server for agents. Supports gene
 license = {file = "LICENSE"}
 requires-python = ">=3.10"
 authors = [{name = "MEOK AI Labs", email = "nicholas@meok.ai"}]
-dependencies = ["mcp>=1.0.0"]
+dependencies = ["mcp>=1.0.0,<2"]
 keywords = ["mcp", "ai", "meok", "legal", "document"]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -21,8 +21,7 @@ classifiers = [
 Homepage = "https://meok.ai"
 Repository = "https://github.com/CSOAI-ORG/legal-document-ai-mcp"
 [tool.hatch.build.targets.wheel]
-packages = ["."]
-only-include = ["server.py", "auth_middleware.py"]
+packages = ["legal_document_ai_mcp"]
 
 [project.scripts]
 legal-document-ai-mcp = "legal_document_ai_mcp.server:main"
